@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "built_at": "2026-11-30T01:22:07Z",
- "results_up_to": "2026-11-25",
+ "built_at": "2026-11-30T13:42:06Z",
+ "results_up_to": "2026-11-29",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-11-30T01:21:58Z"
+  "finished_at": "2026-11-30T13:41:58Z"
  },
  "models": [
-  "cand_odds_surge-odds_2026-10-26",
+  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
   "negbin_pit_comp-noodds_2026-11-15-ucl-exp",
   "negbin_pit_comp-noodds_2026-11-15-uecl-exp",
@@ -226,14 +226,14 @@
   "fixtures": 500,
   "with_odds": 9,
   "cold_start": 49,
-  "results": 586,
+  "results": 740,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 251,
+  "official": 97,
   "experimental": 107,
   "oldest": "2026-10-31"
  },
