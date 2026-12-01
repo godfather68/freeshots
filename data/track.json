@@ -609,7 +609,7 @@
   "live": {
    "label": "Live picks (saved before kick-off)",
    "settled": 1174,
-   "pending": 221,
+   "pending": 239,
    "void": 0,
    "provisional": 0,
    "by_n": {
@@ -1355,7 +1355,7 @@
   "experimental": {
    "label": "European cups (experimental, manual results)",
    "settled": 72,
-   "pending": 107,
+   "pending": 116,
    "void": 0,
    "provisional": 0,
    "by_n": {
