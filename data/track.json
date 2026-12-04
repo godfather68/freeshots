@@ -608,8 +608,8 @@
   },
   "live": {
    "label": "Live picks (saved before kick-off)",
-   "settled": 1199,
-   "pending": 224,
+   "settled": 1200,
+   "pending": 318,
    "void": 0,
    "provisional": 0,
    "by_n": {
@@ -623,8 +623,8 @@
       0.7966,
       0.853
      ],
-     "brier": 0.1699,
-     "brier_baseline": 0.2297,
+     "brier": 0.1701,
+     "brier_baseline": 0.2299,
      "reliability": [
       {
        "band": [
@@ -685,9 +685,9 @@
         0.6,
         0.7
        ],
-       "n": 278,
-       "stated": 0.6565,
-       "realised": 0.6691
+       "n": 279,
+       "stated": 0.6566,
+       "realised": 0.6667
       },
       {
        "band": [
@@ -830,20 +830,6 @@
     }
    },
    "daily": [
-    {
-     "date": "2026-10-26",
-     "matches": 10,
-     "mae": 4.1,
-     "bias": 0.5,
-     "floor80_held": 0.8,
-     "by_n": {
-      "24": {
-       "picks": 5,
-       "hits": 4
-      }
-     },
-     "provisional": 0
-    },
     {
      "date": "2026-10-27",
      "matches": 18,
@@ -1249,6 +1235,20 @@
       }
      },
      "provisional": 0
+    },
+    {
+     "date": "2026-12-03",
+     "matches": 1,
+     "mae": 5.0,
+     "bias": 5.0,
+     "floor80_held": 1.0,
+     "by_n": {
+      "24": {
+       "picks": 0,
+       "hits": 0
+      }
+     },
+     "provisional": 0
     }
    ],
    "weekly": [
@@ -1352,10 +1352,10 @@
     },
     {
      "date": "2026-11-30",
-     "matches": 25,
-     "mae": 4.52,
-     "bias": -0.44,
-     "floor80_held": 0.92,
+     "matches": 26,
+     "mae": 4.54,
+     "bias": -0.23,
+     "floor80_held": 0.9231,
      "by_n": {
       "24": {
        "picks": 18,
