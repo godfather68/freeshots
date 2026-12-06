@@ -609,7 +609,7 @@
   "live": {
    "label": "Live picks (saved before kick-off)",
    "settled": 1200,
-   "pending": 377,
+   "pending": 419,
    "void": 0,
    "provisional": 0,
    "by_n": {

@@ -1,18 +1,17 @@
 {
  "schema": 1,
- "built_at": "2026-12-05T02:40:53Z",
+ "built_at": "2026-12-06T00:59:40Z",
  "results_up_to": "2026-12-03",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-05T02:40:47Z"
+  "finished_at": "2026-12-06T00:59:31Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
   "negbin_pit_comp-noodds_2026-11-15-ucl-exp",
   "negbin_pit_comp-noodds_2026-11-15-uecl-exp",
-  "negbin_pit_comp-noodds_2026-11-15-uel-exp",
-  "negbin_pit_comp_2026-11-15"
+  "negbin_pit_comp-noodds_2026-11-15-uel-exp"
  ],
  "thresholds": {
   "total": [
@@ -39,28 +38,28 @@
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 63
+   "fixtures": 58
   },
   {
    "id": "england-championship",
    "name": "Championship",
    "country": "England",
    "tier": 2,
-   "fixtures": 83
+   "fixtures": 73
   },
   {
    "id": "england-league-one",
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 2
+   "fixtures": 0
   },
   {
    "id": "uefa-champions-league",
@@ -91,28 +90,28 @@
    "name": "Ligue 1",
    "country": "France",
    "tier": 1,
-   "fixtures": 8
+   "fixtures": 3
   },
   {
    "id": "france-ligue-2",
    "name": "Ligue 2",
    "country": "France",
    "tier": 2,
-   "fixtures": 3
+   "fixtures": 1
   },
   {
    "id": "germany-bundesliga",
    "name": "Bundesliga",
    "country": "Germany",
    "tier": 1,
-   "fixtures": 29
+   "fixtures": 20
   },
   {
    "id": "germany-2-bundesliga",
    "name": "2. Bundesliga",
    "country": "Germany",
    "tier": 2,
-   "fixtures": 30
+   "fixtures": 21
   },
   {
    "id": "greece-super-league",
@@ -126,81 +125,80 @@
    "name": "Serie A",
    "country": "Italy",
    "tier": 1,
-   "fixtures": 45
+   "fixtures": 42
   },
   {
    "id": "italy-serie-b",
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 54
+   "fixtures": 44
   },
   {
    "id": "netherlands-eredivisie",
    "name": "Eredivisie",
    "country": "Netherlands",
    "tier": 1,
-   "fixtures": 8
+   "fixtures": 4
   },
   {
    "id": "portugal-primeira-liga",
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 8
+   "fixtures": 5
   },
   {
    "id": "scotland-premiership",
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 37
+   "fixtures": 31
   },
   {
    "id": "scotland-championship",
    "name": "Championship",
    "country": "Scotland",
    "tier": 2,
-   "fixtures": 4
+   "fixtures": 0
   },
   {
    "id": "scotland-league-one",
    "name": "League One",
    "country": "Scotland",
    "tier": 3,
-   "fixtures": 5
+   "fixtures": 0
   },
   {
    "id": "scotland-league-two",
    "name": "League Two",
    "country": "Scotland",
    "tier": 4,
-   "fixtures": 4
+   "fixtures": 0
   },
   {
    "id": "spain-la-liga",
    "name": "La Liga",
    "country": "Spain",
    "tier": 1,
-   "fixtures": 45
+   "fixtures": 41
   },
   {
    "id": "spain-segunda-division",
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 50
+   "fixtures": 46
   },
   {
    "id": "turkey-super-lig",
    "name": "Super Lig",
    "country": "Turkey",
    "tier": 1,
-   "fixtures": 26
+   "fixtures": 23
   }
  ],
  "days": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
@@ -221,11 +219,12 @@
   "2026-12-30",
   "2027-01-01",
   "2027-01-02",
-  "2027-01-03"
+  "2027-01-03",
+  "2027-01-05"
  ],
  "counts": {
-  "fixtures": 610,
-  "with_odds": 137,
+  "fixtures": 517,
+  "with_odds": 56,
   "cold_start": 49,
   "results": 583,
   "provisional_results": 0
@@ -234,9 +233,9 @@
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 106,
-  "experimental": 91,
-  "oldest": "2026-11-05"
+  "official": 204,
+  "experimental": 55,
+  "oldest": "2026-11-07"
  },
  "model_history": [
   {
