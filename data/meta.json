@@ -1,13 +1,12 @@
 {
  "schema": 1,
- "built_at": "2026-12-07T00:39:32Z",
- "results_up_to": "2026-12-03",
+ "built_at": "2026-12-08T05:00:14Z",
+ "results_up_to": "2026-12-07",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-07T00:39:24Z"
+  "finished_at": "2026-12-08T05:00:04Z"
  },
  "models": [
-  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
   "negbin_pit_comp-noodds_2026-11-15-ucl-exp",
   "negbin_pit_comp-noodds_2026-11-15-uecl-exp",
@@ -38,7 +37,7 @@
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 59
+   "fixtures": 60
   },
   {
    "id": "england-championship",
@@ -97,7 +96,7 @@
    "name": "Ligue 2",
    "country": "France",
    "tier": 2,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "germany-bundesliga",
@@ -118,14 +117,14 @@
    "name": "Super League",
    "country": "Greece",
    "tier": 1,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "italy-serie-a",
    "name": "Serie A",
    "country": "Italy",
    "tier": 1,
-   "fixtures": 42
+   "fixtures": 40
   },
   {
    "id": "italy-serie-b",
@@ -146,14 +145,14 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "scotland-premiership",
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 31
+   "fixtures": 30
   },
   {
    "id": "scotland-championship",
@@ -181,25 +180,24 @@
    "name": "La Liga",
    "country": "Spain",
    "tier": 1,
-   "fixtures": 31
+   "fixtures": 30
   },
   {
    "id": "spain-segunda-division",
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 35
+   "fixtures": 33
   },
   {
    "id": "turkey-super-lig",
    "name": "Super Lig",
    "country": "Turkey",
    "tier": 1,
-   "fixtures": 19
+   "fixtures": 18
   }
  ],
  "days": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
@@ -220,22 +218,23 @@
   "2027-01-02",
   "2027-01-03",
   "2027-01-05",
-  "2027-01-06"
+  "2027-01-06",
+  "2027-01-07"
  ],
  "counts": {
-  "fixtures": 467,
-  "with_odds": 10,
+  "fixtures": 458,
+  "with_odds": 0,
   "cold_start": 49,
-  "results": 563,
+  "results": 638,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 268,
+  "official": 116,
   "experimental": 55,
-  "oldest": "2026-11-07"
+  "oldest": "2026-11-08"
  },
  "model_history": [
   {
