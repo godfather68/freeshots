@@ -1,12 +1,13 @@
 {
  "schema": 1,
- "built_at": "2026-12-08T05:00:14Z",
+ "built_at": "2026-12-08T18:09:28Z",
  "results_up_to": "2026-12-07",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-08T05:00:04Z"
+  "finished_at": "2026-12-08T18:09:21Z"
  },
  "models": [
+  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
   "negbin_pit_comp-noodds_2026-11-15-ucl-exp",
   "negbin_pit_comp-noodds_2026-11-15-uecl-exp",
@@ -51,7 +52,7 @@
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 1
   },
   {
    "id": "england-league-two",
@@ -131,7 +132,7 @@
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 40
+   "fixtures": 45
   },
   {
    "id": "netherlands-eredivisie",
@@ -187,7 +188,7 @@
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 33
+   "fixtures": 36
   },
   {
    "id": "turkey-super-lig",
@@ -222,8 +223,8 @@
   "2027-01-07"
  ],
  "counts": {
-  "fixtures": 458,
-  "with_odds": 0,
+  "fixtures": 467,
+  "with_odds": 26,
   "cold_start": 49,
   "results": 638,
   "provisional_results": 0
@@ -232,7 +233,7 @@
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 116,
+  "official": 126,
   "experimental": 55,
   "oldest": "2026-11-08"
  },
