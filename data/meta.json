@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-08T18:09:28Z",
+ "built_at": "2026-12-09T00:07:28Z",
  "results_up_to": "2026-12-07",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-08T18:09:21Z"
+  "finished_at": "2026-12-09T00:07:19Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
@@ -45,7 +45,7 @@
    "name": "Championship",
    "country": "England",
    "tier": 2,
-   "fixtures": 72
+   "fixtures": 64
   },
   {
    "id": "england-league-one",
@@ -66,7 +66,7 @@
    "name": "UEFA Champions League",
    "country": "Europe",
    "tier": 1,
-   "fixtures": 18,
+   "fixtures": 9,
    "featured": true
   },
   {
@@ -132,7 +132,7 @@
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 45
+   "fixtures": 35
   },
   {
    "id": "netherlands-eredivisie",
@@ -199,7 +199,6 @@
   }
  ],
  "days": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
@@ -223,19 +222,19 @@
   "2027-01-07"
  ],
  "counts": {
-  "fixtures": 467,
-  "with_odds": 26,
-  "cold_start": 49,
-  "results": 638,
+  "fixtures": 440,
+  "with_odds": 13,
+  "cold_start": 46,
+  "results": 582,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 126,
-  "experimental": 55,
-  "oldest": "2026-11-08"
+  "official": 119,
+  "experimental": 64,
+  "oldest": "2026-11-15"
  },
  "model_history": [
   {
