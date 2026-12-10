@@ -608,20 +608,20 @@
   },
   "live": {
    "label": "Live picks (saved before kick-off)",
-   "settled": 1355,
-   "pending": 274,
+   "settled": 1380,
+   "pending": 249,
    "void": 0,
    "provisional": 0,
    "by_n": {
     "24": {
      "selected_min_prob": 0.7,
-     "n": 789,
-     "hits": 652,
-     "hit_rate": 0.8264,
-     "mean_stated": 0.7908,
+     "n": 805,
+     "hits": 666,
+     "hit_rate": 0.8273,
+     "mean_stated": 0.7905,
      "wilson95": [
-      0.7984,
-      0.8512
+      0.7997,
+      0.8519
      ],
      "brier": 0.1687,
      "brier_baseline": 0.2274,
@@ -676,26 +676,26 @@
         0.5,
         0.6
        ],
-       "n": 132,
-       "stated": 0.5577,
-       "realised": 0.5758
+       "n": 134,
+       "stated": 0.5578,
+       "realised": 0.5821
       },
       {
        "band": [
         0.6,
         0.7
        ],
-       "n": 304,
-       "stated": 0.656,
-       "realised": 0.6612
+       "n": 311,
+       "stated": 0.6565,
+       "realised": 0.6559
       },
       {
        "band": [
         0.7,
         0.8
        ],
-       "n": 478,
-       "stated": 0.7513,
+       "n": 488,
+       "stated": 0.7512,
        "realised": 0.7992
       },
       {
@@ -703,9 +703,9 @@
         0.8,
         0.9
        ],
-       "n": 266,
-       "stated": 0.8399,
-       "realised": 0.8609
+       "n": 272,
+       "stated": 0.8396,
+       "realised": 0.864
       },
       {
        "band": [
@@ -720,15 +720,15 @@
      "by_league": [
       {
        "league": "england-championship",
-       "n": 77,
-       "hit_rate": 0.8182,
-       "stated": 0.7702
+       "n": 84,
+       "hit_rate": 0.8214,
+       "stated": 0.77
       },
       {
        "league": "italy-serie-b",
-       "n": 71,
-       "hit_rate": 0.8169,
-       "stated": 0.7765
+       "n": 80,
+       "hit_rate": 0.825,
+       "stated": 0.7775
       },
       {
        "league": "germany-bundesliga",
@@ -830,34 +830,6 @@
     }
    },
    "daily": [
-    {
-     "date": "2026-10-31",
-     "matches": 101,
-     "mae": 4.48,
-     "bias": -0.5,
-     "floor80_held": 0.8614,
-     "by_n": {
-      "24": {
-       "picks": 57,
-       "hits": 47
-      }
-     },
-     "provisional": 0
-    },
-    {
-     "date": "2026-11-01",
-     "matches": 49,
-     "mae": 4.27,
-     "bias": 0.1,
-     "floor80_held": 0.8571,
-     "by_n": {
-      "24": {
-       "picks": 32,
-       "hits": 28
-      }
-     },
-     "provisional": 0
-    },
     {
      "date": "2026-11-02",
      "matches": 15,
@@ -1249,6 +1221,34 @@
       }
      },
      "provisional": 0
+    },
+    {
+     "date": "2026-12-08",
+     "matches": 13,
+     "mae": 4.92,
+     "bias": -0.31,
+     "floor80_held": 0.8462,
+     "by_n": {
+      "24": {
+       "picks": 9,
+       "hits": 8
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-09",
+     "matches": 12,
+     "mae": 4.58,
+     "bias": -0.42,
+     "floor80_held": 0.8333,
+     "by_n": {
+      "24": {
+       "picks": 7,
+       "hits": 6
+      }
+     },
+     "provisional": 0
     }
    ],
    "weekly": [
@@ -1366,14 +1366,14 @@
     },
     {
      "date": "2026-12-07",
-     "matches": 10,
-     "mae": 4.8,
-     "bias": -1.6,
-     "floor80_held": 0.8,
+     "matches": 35,
+     "mae": 4.77,
+     "bias": -0.71,
+     "floor80_held": 0.8286,
      "by_n": {
       "24": {
-       "picks": 6,
-       "hits": 5
+       "picks": 22,
+       "hits": 19
       }
      },
      "provisional": 0
@@ -1383,7 +1383,7 @@
   "experimental": {
    "label": "European cups (experimental, manual results)",
    "settled": 72,
-   "pending": 161,
+   "pending": 179,
    "void": 0,
    "provisional": 0,
    "by_n": {
