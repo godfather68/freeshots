@@ -1,13 +1,12 @@
 {
  "schema": 1,
- "built_at": "2026-12-14T00:55:15Z",
- "results_up_to": "2026-12-09",
+ "built_at": "2026-12-15T03:29:05Z",
+ "results_up_to": "2026-12-14",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-14T00:55:07Z"
+  "finished_at": "2026-12-15T03:28:57Z"
  },
  "models": [
-  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
   "negbin_pit_comp-noodds_2026-11-15-uecl-exp"
  ],
@@ -36,7 +35,7 @@
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 51
+   "fixtures": 50
   },
   {
    "id": "england-championship",
@@ -95,7 +94,7 @@
    "name": "Ligue 2",
    "country": "France",
    "tier": 2,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "germany-bundesliga",
@@ -116,14 +115,14 @@
    "name": "Super League",
    "country": "Greece",
    "tier": 1,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "italy-serie-a",
    "name": "Serie A",
    "country": "Italy",
    "tier": 1,
-   "fixtures": 42
+   "fixtures": 40
   },
   {
    "id": "italy-serie-b",
@@ -144,7 +143,7 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "scotland-premiership",
@@ -179,25 +178,24 @@
    "name": "La Liga",
    "country": "Spain",
    "tier": 1,
-   "fixtures": 31
+   "fixtures": 30
   },
   {
    "id": "spain-segunda-division",
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 34
+   "fixtures": 33
   },
   {
    "id": "turkey-super-lig",
    "name": "Super Lig",
    "country": "Turkey",
    "tier": 1,
-   "fixtures": 10
+   "fixtures": 9
   }
  ],
  "days": [
-  "2026-12-14",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
@@ -218,17 +216,17 @@
   "2027-01-12"
  ],
  "counts": {
-  "fixtures": 351,
-  "with_odds": 9,
+  "fixtures": 342,
+  "with_odds": 0,
   "cold_start": 16,
-  "results": 605,
+  "results": 752,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 319,
+  "official": 147,
   "experimental": 109,
   "oldest": "2026-11-15"
  },

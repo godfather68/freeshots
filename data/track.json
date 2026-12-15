@@ -608,298 +608,228 @@
   },
   "live": {
    "label": "Live picks (saved before kick-off)",
-   "settled": 1380,
-   "pending": 470,
+   "settled": 1561,
+   "pending": 289,
    "void": 0,
    "provisional": 0,
    "by_n": {
     "24": {
      "selected_min_prob": 0.7,
-     "n": 805,
-     "hits": 666,
-     "hit_rate": 0.8273,
-     "mean_stated": 0.7905,
+     "n": 910,
+     "hits": 751,
+     "hit_rate": 0.8253,
+     "mean_stated": 0.7914,
      "wilson95": [
-      0.7997,
-      0.8519
+      0.7992,
+      0.8486
      ],
-     "brier": 0.1687,
-     "brier_baseline": 0.2274,
+     "brier": 0.1684,
+     "brier_baseline": 0.2271,
      "reliability": [
       {
        "band": [
         0.0,
         0.1
        ],
-       "n": 46,
-       "stated": 0.0637,
-       "realised": 0.0435
+       "n": 54,
+       "stated": 0.0654,
+       "realised": 0.0556
       },
       {
        "band": [
         0.1,
         0.2
        ],
-       "n": 36,
-       "stated": 0.1396,
-       "realised": 0.0833
+       "n": 40,
+       "stated": 0.1393,
+       "realised": 0.075
       },
       {
        "band": [
         0.2,
         0.3
        ],
-       "n": 16,
-       "stated": 0.2423,
-       "realised": 0.1875
+       "n": 18,
+       "stated": 0.2412,
+       "realised": 0.1667
       },
       {
        "band": [
         0.3,
         0.4
        ],
-       "n": 5,
-       "stated": 0.3644,
-       "realised": 0.6
+       "n": 7,
+       "stated": 0.367,
+       "realised": 0.5714
       },
       {
        "band": [
         0.4,
         0.5
        ],
-       "n": 27,
-       "stated": 0.4643,
-       "realised": 0.4444
+       "n": 29,
+       "stated": 0.4641,
+       "realised": 0.4483
       },
       {
        "band": [
         0.5,
         0.6
        ],
-       "n": 134,
-       "stated": 0.5578,
-       "realised": 0.5821
+       "n": 156,
+       "stated": 0.5594,
+       "realised": 0.5769
       },
       {
        "band": [
         0.6,
         0.7
        ],
-       "n": 311,
-       "stated": 0.6565,
-       "realised": 0.6559
+       "n": 347,
+       "stated": 0.656,
+       "realised": 0.6657
       },
       {
        "band": [
         0.7,
         0.8
        ],
-       "n": 488,
-       "stated": 0.7512,
-       "realised": 0.7992
+       "n": 545,
+       "stated": 0.7508,
+       "realised": 0.7945
       },
       {
        "band": [
         0.8,
         0.9
        ],
-       "n": 272,
-       "stated": 0.8396,
-       "realised": 0.864
+       "n": 309,
+       "stated": 0.8398,
+       "realised": 0.8608
       },
       {
        "band": [
         0.9,
         1.0
        ],
-       "n": 45,
-       "stated": 0.9204,
-       "realised": 0.9111
+       "n": 56,
+       "stated": 0.9197,
+       "realised": 0.9286
       }
      ],
      "by_league": [
       {
        "league": "england-championship",
-       "n": 84,
-       "hit_rate": 0.8214,
-       "stated": 0.77
+       "n": 92,
+       "hit_rate": 0.8261,
+       "stated": 0.7717
       },
       {
        "league": "italy-serie-b",
-       "n": 80,
-       "hit_rate": 0.825,
-       "stated": 0.7775
+       "n": 89,
+       "hit_rate": 0.8202,
+       "stated": 0.7794
       },
       {
        "league": "germany-bundesliga",
-       "n": 63,
-       "hit_rate": 0.8413,
-       "stated": 0.8532
-      },
-      {
-       "league": "england-league-one",
-       "n": 60,
-       "hit_rate": 0.8167,
-       "stated": 0.7579
-      },
-      {
-       "league": "germany-2-bundesliga",
-       "n": 60,
-       "hit_rate": 0.8667,
-       "stated": 0.8335
-      },
-      {
-       "league": "netherlands-eredivisie",
-       "n": 60,
-       "hit_rate": 0.9,
-       "stated": 0.8381
+       "n": 72,
+       "hit_rate": 0.8472,
+       "stated": 0.8568
       },
       {
        "league": "italy-serie-a",
-       "n": 59,
-       "hit_rate": 0.8136,
-       "stated": 0.8082
+       "n": 68,
+       "hit_rate": 0.8235,
+       "stated": 0.8075
+      },
+      {
+       "league": "netherlands-eredivisie",
+       "n": 68,
+       "hit_rate": 0.8676,
+       "stated": 0.8384
+      },
+      {
+       "league": "germany-2-bundesliga",
+       "n": 67,
+       "hit_rate": 0.8806,
+       "stated": 0.8351
+      },
+      {
+       "league": "england-league-one",
+       "n": 66,
+       "hit_rate": 0.8182,
+       "stated": 0.759
       },
       {
        "league": "england-premier-league",
-       "n": 58,
-       "hit_rate": 0.8103,
-       "stated": 0.7591
-      },
-      {
-       "league": "scotland-premiership",
-       "n": 48,
-       "hit_rate": 0.875,
-       "stated": 0.801
+       "n": 64,
+       "hit_rate": 0.8281,
+       "stated": 0.7609
       },
       {
        "league": "spain-la-liga",
-       "n": 46,
-       "hit_rate": 0.8261,
-       "stated": 0.7751
+       "n": 53,
+       "hit_rate": 0.8302,
+       "stated": 0.7797
       },
       {
-       "league": "turkey-super-lig",
-       "n": 40,
-       "hit_rate": 0.775,
-       "stated": 0.7742
+       "league": "scotland-premiership",
+       "n": 52,
+       "hit_rate": 0.8654,
+       "stated": 0.8039
       },
       {
        "league": "belgium-pro-league",
-       "n": 38,
-       "hit_rate": 0.8947,
-       "stated": 0.8021
+       "n": 47,
+       "hit_rate": 0.8936,
+       "stated": 0.8001
+      },
+      {
+       "league": "turkey-super-lig",
+       "n": 47,
+       "hit_rate": 0.7872,
+       "stated": 0.7728
       },
       {
        "league": "spain-segunda-division",
-       "n": 37,
-       "hit_rate": 0.6757,
-       "stated": 0.7672
+       "n": 41,
+       "hit_rate": 0.6341,
+       "stated": 0.7649
       },
       {
        "league": "france-ligue-1",
-       "n": 31,
-       "hit_rate": 0.7742,
-       "stated": 0.7651
+       "n": 36,
+       "hit_rate": 0.7778,
+       "stated": 0.7614
       },
       {
        "league": "england-league-two",
-       "n": 22,
-       "hit_rate": 0.8182,
-       "stated": 0.7474
+       "n": 24,
+       "hit_rate": 0.7917,
+       "stated": 0.7455
       },
       {
        "league": "portugal-primeira-liga",
-       "n": 7,
-       "hit_rate": 0.8571,
-       "stated": 0.7394
+       "n": 9,
+       "hit_rate": 0.8889,
+       "stated": 0.7371
       },
       {
        "league": "france-ligue-2",
-       "n": 6,
-       "hit_rate": 1.0,
-       "stated": 0.737
+       "n": 8,
+       "hit_rate": 0.75,
+       "stated": 0.733
       },
       {
        "league": "greece-super-league",
-       "n": 6,
-       "hit_rate": 0.6667,
-       "stated": 0.7627
+       "n": 7,
+       "hit_rate": 0.7143,
+       "stated": 0.7556
       }
      ]
     }
    },
    "daily": [
-    {
-     "date": "2026-11-02",
-     "matches": 15,
-     "mae": 5.2,
-     "bias": -0.67,
-     "floor80_held": 0.7333,
-     "by_n": {
-      "24": {
-       "picks": 5,
-       "hits": 2
-      }
-     },
-     "provisional": 0
-    },
-    {
-     "date": "2026-11-03",
-     "matches": 13,
-     "mae": 2.92,
-     "bias": 1.38,
-     "floor80_held": 0.9231,
-     "by_n": {
-      "24": {
-       "picks": 9,
-       "hits": 7
-      }
-     },
-     "provisional": 0
-    },
-    {
-     "date": "2026-11-04",
-     "matches": 5,
-     "mae": 2.8,
-     "bias": 2.8,
-     "floor80_held": 1.0,
-     "by_n": {
-      "24": {
-       "picks": 3,
-       "hits": 3
-      }
-     },
-     "provisional": 0
-    },
-    {
-     "date": "2026-11-06",
-     "matches": 20,
-     "mae": 3.8,
-     "bias": 0.9,
-     "floor80_held": 0.85,
-     "by_n": {
-      "24": {
-       "picks": 11,
-       "hits": 9
-      }
-     },
-     "provisional": 0
-    },
-    {
-     "date": "2026-11-07",
-     "matches": 80,
-     "mae": 4.91,
-     "bias": 0.06,
-     "floor80_held": 0.8,
-     "by_n": {
-      "24": {
-       "picks": 45,
-       "hits": 38
-      }
-     },
-     "provisional": 0
-    },
     {
      "date": "2026-11-08",
      "matches": 56,
@@ -1249,6 +1179,76 @@
       }
      },
      "provisional": 0
+    },
+    {
+     "date": "2026-12-10",
+     "matches": 1,
+     "mae": 10.0,
+     "bias": 10.0,
+     "floor80_held": 0.0,
+     "by_n": {
+      "24": {
+       "picks": 1,
+       "hits": 0
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-11",
+     "matches": 15,
+     "mae": 5.13,
+     "bias": 1.4,
+     "floor80_held": 0.6,
+     "by_n": {
+      "24": {
+       "picks": 7,
+       "hits": 4
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-12",
+     "matches": 102,
+     "mae": 4.72,
+     "bias": -0.74,
+     "floor80_held": 0.8627,
+     "by_n": {
+      "24": {
+       "picks": 55,
+       "hits": 45
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-13",
+     "matches": 54,
+     "mae": 4.89,
+     "bias": -0.85,
+     "floor80_held": 0.8889,
+     "by_n": {
+      "24": {
+       "picks": 39,
+       "hits": 34
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-14",
+     "matches": 9,
+     "mae": 6.78,
+     "bias": -2.56,
+     "floor80_held": 0.7778,
+     "by_n": {
+      "24": {
+       "picks": 3,
+       "hits": 2
+      }
+     },
+     "provisional": 0
     }
    ],
    "weekly": [
@@ -1366,14 +1366,28 @@
     },
     {
      "date": "2026-12-07",
-     "matches": 35,
-     "mae": 4.77,
-     "bias": -0.71,
-     "floor80_held": 0.8286,
+     "matches": 207,
+     "mae": 4.83,
+     "bias": -0.56,
+     "floor80_held": 0.8406,
      "by_n": {
       "24": {
-       "picks": 22,
-       "hits": 19
+       "picks": 124,
+       "hits": 102
+      }
+     },
+     "provisional": 0
+    },
+    {
+     "date": "2026-12-14",
+     "matches": 9,
+     "mae": 6.78,
+     "bias": -2.56,
+     "floor80_held": 0.7778,
+     "by_n": {
+      "24": {
+       "picks": 3,
+       "hits": 2
       }
      },
      "provisional": 0
