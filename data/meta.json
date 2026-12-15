@@ -1,14 +1,16 @@
 {
  "schema": 1,
- "built_at": "2026-12-15T03:29:05Z",
+ "built_at": "2026-12-15T13:19:13Z",
  "results_up_to": "2026-12-14",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-15T03:28:57Z"
+  "finished_at": "2026-12-15T13:19:05Z"
  },
  "models": [
+  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-11-15",
-  "negbin_pit_comp-noodds_2026-11-15-uecl-exp"
+  "negbin_pit_comp-noodds_2026-11-15-uecl-exp",
+  "negbin_pit_comp_2026-11-15"
  ],
  "thresholds": {
   "total": [
@@ -49,14 +51,14 @@
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 3
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 0
+   "fixtures": 2
   },
   {
    "id": "uefa-champions-league",
@@ -115,7 +117,7 @@
    "name": "Super League",
    "country": "Greece",
    "tier": 1,
-   "fixtures": 0
+   "fixtures": 1
   },
   {
    "id": "italy-serie-a",
@@ -157,21 +159,21 @@
    "name": "Championship",
    "country": "Scotland",
    "tier": 2,
-   "fixtures": 0
+   "fixtures": 1
   },
   {
    "id": "scotland-league-one",
    "name": "League One",
    "country": "Scotland",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 1
   },
   {
    "id": "scotland-league-two",
    "name": "League Two",
    "country": "Scotland",
    "tier": 4,
-   "fixtures": 0
+   "fixtures": 1
   },
   {
    "id": "spain-la-liga",
@@ -196,6 +198,8 @@
   }
  ],
  "days": [
+  "2026-12-15",
+  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
@@ -216,8 +220,8 @@
   "2027-01-12"
  ],
  "counts": {
-  "fixtures": 342,
-  "with_odds": 0,
+  "fixtures": 351,
+  "with_odds": 9,
   "cold_start": 16,
   "results": 752,
   "provisional_results": 0
