@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-16T01:34:07Z",
+ "built_at": "2026-12-16T22:10:53Z",
  "results_up_to": "2026-12-14",
  "last_job": {
-  "status": "ok",
-  "finished_at": "2026-12-16T01:34:01Z"
+  "status": "partial",
+  "finished_at": "2026-12-16T22:10:46Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
