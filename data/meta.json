@@ -1,13 +1,15 @@
 {
  "schema": 1,
- "built_at": "2026-12-18T00:42:16Z",
+ "built_at": "2026-12-18T13:53:52Z",
  "results_up_to": "2026-12-14",
  "last_job": {
   "status": "partial",
-  "finished_at": "2026-12-18T00:42:07Z"
+  "finished_at": "2026-12-18T13:53:41Z"
  },
  "models": [
-  "fin_c-noodds_2026-11-15"
+  "cand_odds_surge-odds_2026-11-29",
+  "fin_c-noodds_2026-11-15",
+  "negbin_pit_comp_2026-11-15"
  ],
  "thresholds": {
   "total": [
@@ -34,7 +36,7 @@
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 60
+   "fixtures": 65
   },
   {
    "id": "england-championship",
@@ -48,14 +50,14 @@
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 12
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 0
+   "fixtures": 11
   },
   {
    "id": "uefa-champions-league",
@@ -100,91 +102,91 @@
    "name": "Bundesliga",
    "country": "Germany",
    "tier": 1,
-   "fixtures": 36
+   "fixtures": 40
   },
   {
    "id": "germany-2-bundesliga",
    "name": "2. Bundesliga",
    "country": "Germany",
    "tier": 2,
-   "fixtures": 18
+   "fixtures": 23
   },
   {
    "id": "greece-super-league",
    "name": "Super League",
    "country": "Greece",
    "tier": 1,
-   "fixtures": 0
+   "fixtures": 7
   },
   {
    "id": "italy-serie-a",
    "name": "Serie A",
    "country": "Italy",
    "tier": 1,
-   "fixtures": 50
+   "fixtures": 55
   },
   {
    "id": "italy-serie-b",
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 40
+   "fixtures": 43
   },
   {
    "id": "netherlands-eredivisie",
    "name": "Eredivisie",
    "country": "Netherlands",
    "tier": 1,
-   "fixtures": 0
+   "fixtures": 9
   },
   {
    "id": "portugal-primeira-liga",
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 0
+   "fixtures": 7
   },
   {
    "id": "scotland-premiership",
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 30
+   "fixtures": 31
   },
   {
    "id": "scotland-championship",
    "name": "Championship",
    "country": "Scotland",
    "tier": 2,
-   "fixtures": 0
+   "fixtures": 5
   },
   {
    "id": "scotland-league-one",
    "name": "League One",
    "country": "Scotland",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 5
   },
   {
    "id": "scotland-league-two",
    "name": "League Two",
    "country": "Scotland",
    "tier": 4,
-   "fixtures": 0
+   "fixtures": 5
   },
   {
    "id": "spain-la-liga",
    "name": "La Liga",
    "country": "Spain",
    "tier": 1,
-   "fixtures": 40
+   "fixtures": 45
   },
   {
    "id": "spain-segunda-division",
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 44
+   "fixtures": 50
   },
   {
    "id": "turkey-super-lig",
@@ -217,8 +219,8 @@
   "2027-01-17"
  ],
  "counts": {
-  "fixtures": 423,
-  "with_odds": 0,
+  "fixtures": 518,
+  "with_odds": 166,
   "cold_start": 0,
   "results": 747,
   "provisional_results": 0
