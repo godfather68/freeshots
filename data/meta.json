@@ -1,14 +1,15 @@
 {
  "schema": 1,
- "built_at": "2026-12-21T23:36:01Z",
+ "built_at": "2026-12-22T01:52:38Z",
  "results_up_to": "2026-12-21",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-21T23:35:51Z"
+  "finished_at": "2026-12-22T01:52:29Z"
  },
  "models": [
   "fin_c-noodds_2026-12-16",
-  "negbin_pit_comp-noodds_2026-12-16-ucl-exp"
+  "negbin_pit_comp-noodds_2026-12-16-ucl-exp",
+  "negbin_pit_comp-noodds_2026-12-16-uel-exp"
  ],
  "thresholds": {
   "total": [
@@ -79,7 +80,7 @@
    "name": "UEFA Europa League",
    "country": "Europe",
    "tier": 1,
-   "fixtures": 0,
+   "fixtures": 18,
    "featured": true
   },
   {
@@ -213,22 +214,23 @@
   "2027-01-16",
   "2027-01-17",
   "2027-01-19",
-  "2027-01-20"
+  "2027-01-20",
+  "2027-01-21"
  ],
  "counts": {
-  "fixtures": 336,
+  "fixtures": 354,
   "with_odds": 0,
-  "cold_start": 7,
-  "results": 907,
+  "cold_start": 20,
+  "results": 798,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 174,
+  "official": 164,
   "experimental": 127,
-  "oldest": "2026-11-21"
+  "oldest": "2026-11-22"
  },
  "model_history": [
   {
