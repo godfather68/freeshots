@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-22T16:47:02Z",
+ "built_at": "2026-12-23T02:55:57Z",
  "results_up_to": "2026-12-21",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-22T16:46:52Z"
+  "finished_at": "2026-12-23T02:55:50Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
@@ -52,7 +52,7 @@
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 1
+   "fixtures": 0
   },
   {
    "id": "england-league-two",
@@ -146,7 +146,7 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 2
+   "fixtures": 0
   },
   {
    "id": "scotland-premiership",
@@ -199,7 +199,6 @@
   }
  ],
  "days": [
-  "2026-12-22",
   "2026-12-23",
   "2026-12-26",
   "2026-12-27",
@@ -222,19 +221,19 @@
   "2027-01-21"
  ],
  "counts": {
-  "fixtures": 364,
-  "with_odds": 10,
+  "fixtures": 361,
+  "with_odds": 7,
   "cold_start": 20,
-  "results": 798,
+  "results": 754,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 164,
+  "official": 155,
   "experimental": 127,
-  "oldest": "2026-11-22"
+  "oldest": "2026-11-23"
  },
  "model_history": [
   {
