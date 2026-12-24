@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-24T01:29:35Z",
- "results_up_to": "2026-12-21",
+ "built_at": "2026-12-24T13:43:09Z",
+ "results_up_to": "2026-12-23",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-24T01:29:30Z"
+  "finished_at": "2026-12-24T13:42:59Z"
  },
  "models": [
   "fin_c-noodds_2026-12-16",
@@ -222,14 +222,14 @@
   "fixtures": 418,
   "with_odds": 0,
   "cold_start": 20,
-  "results": 746,
+  "results": 756,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 161,
+  "official": 151,
   "experimental": 127,
   "oldest": "2026-11-24"
  },
