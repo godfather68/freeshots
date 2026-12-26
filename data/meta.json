@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-25T03:23:33Z",
+ "built_at": "2026-12-26T03:01:13Z",
  "results_up_to": "2026-12-23",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-25T03:23:26Z"
+  "finished_at": "2026-12-26T03:01:02Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
@@ -226,7 +226,7 @@
   "fixtures": 497,
   "with_odds": 84,
   "cold_start": 20,
-  "results": 734,
+  "results": 726,
   "provisional_results": 0
  },
  "record": {
