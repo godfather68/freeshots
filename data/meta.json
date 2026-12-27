@@ -1,17 +1,16 @@
 {
  "schema": 1,
- "built_at": "2026-12-26T03:01:13Z",
+ "built_at": "2026-12-27T05:32:54Z",
  "results_up_to": "2026-12-23",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-26T03:01:02Z"
+  "finished_at": "2026-12-27T05:32:47Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-12-16",
   "negbin_pit_comp-noodds_2026-12-16-ucl-exp",
-  "negbin_pit_comp-noodds_2026-12-16-uel-exp",
-  "negbin_pit_comp_2026-12-16"
+  "negbin_pit_comp-noodds_2026-12-16-uel-exp"
  ],
  "thresholds": {
   "total": [
@@ -31,35 +30,35 @@
    "name": "Pro League",
    "country": "Belgium",
    "tier": 1,
-   "fixtures": 27
+   "fixtures": 22
   },
   {
    "id": "england-premier-league",
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 60
+   "fixtures": 53
   },
   {
    "id": "england-championship",
    "name": "Championship",
    "country": "England",
    "tier": 2,
-   "fixtures": 60
+   "fixtures": 56
   },
   {
    "id": "england-league-one",
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 12
+   "fixtures": 0
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 12
+   "fixtures": 0
   },
   {
    "id": "uefa-champions-league",
@@ -132,7 +131,7 @@
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 41
+   "fixtures": 40
   },
   {
    "id": "netherlands-eredivisie",
@@ -153,28 +152,28 @@
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 30
+   "fixtures": 25
   },
   {
    "id": "scotland-championship",
    "name": "Championship",
    "country": "Scotland",
    "tier": 2,
-   "fixtures": 3
+   "fixtures": 0
   },
   {
    "id": "scotland-league-one",
    "name": "League One",
    "country": "Scotland",
    "tier": 3,
-   "fixtures": 3
+   "fixtures": 0
   },
   {
    "id": "scotland-league-two",
    "name": "League Two",
    "country": "Scotland",
    "tier": 4,
-   "fixtures": 3
+   "fixtures": 0
   },
   {
    "id": "spain-la-liga",
@@ -199,7 +198,6 @@
   }
  ],
  "days": [
-  "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
@@ -220,22 +218,23 @@
   "2027-01-20",
   "2027-01-21",
   "2027-01-23",
-  "2027-01-24"
+  "2027-01-24",
+  "2027-01-26"
  ],
  "counts": {
-  "fixtures": 497,
-  "with_odds": 84,
+  "fixtures": 442,
+  "with_odds": 21,
   "cold_start": 20,
-  "results": 726,
+  "results": 725,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 147,
-  "experimental": 118,
-  "oldest": "2026-11-25"
+  "official": 210,
+  "experimental": 72,
+  "oldest": "2026-11-28"
  },
  "model_history": [
   {
