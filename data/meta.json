@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-27T13:03:03Z",
+ "built_at": "2026-12-28T01:06:37Z",
  "results_up_to": "2026-12-26",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-27T13:02:53Z"
+  "finished_at": "2026-12-28T01:06:27Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-11-29",
@@ -30,21 +30,21 @@
    "name": "Pro League",
    "country": "Belgium",
    "tier": 1,
-   "fixtures": 22
+   "fixtures": 18
   },
   {
    "id": "england-premier-league",
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 53
+   "fixtures": 50
   },
   {
    "id": "england-championship",
    "name": "Championship",
    "country": "England",
    "tier": 2,
-   "fixtures": 56
+   "fixtures": 60
   },
   {
    "id": "england-league-one",
@@ -65,7 +65,7 @@
    "name": "UEFA Champions League",
    "country": "Europe",
    "tier": 1,
-   "fixtures": 18,
+   "fixtures": 36,
    "featured": true
   },
   {
@@ -131,7 +131,7 @@
    "name": "Serie B",
    "country": "Italy",
    "tier": 2,
-   "fixtures": 40
+   "fixtures": 30
   },
   {
    "id": "netherlands-eredivisie",
@@ -145,14 +145,14 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 4
+   "fixtures": 3
   },
   {
    "id": "scotland-premiership",
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 25
+   "fixtures": 24
   },
   {
    "id": "scotland-championship",
@@ -198,7 +198,6 @@
   }
  ],
  "days": [
-  "2026-12-27",
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
@@ -219,20 +218,21 @@
   "2027-01-21",
   "2027-01-23",
   "2027-01-24",
-  "2027-01-26"
+  "2027-01-26",
+  "2027-01-27"
  ],
  "counts": {
-  "fixtures": 442,
-  "with_odds": 21,
-  "cold_start": 20,
-  "results": 725,
+  "fixtures": 445,
+  "with_odds": 3,
+  "cold_start": 27,
+  "results": 711,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 210,
+  "official": 229,
   "experimental": 72,
   "oldest": "2026-11-28"
  },
