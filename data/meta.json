@@ -1,13 +1,12 @@
 {
  "schema": 1,
- "built_at": "2026-12-28T01:06:37Z",
- "results_up_to": "2026-12-26",
+ "built_at": "2026-12-29T01:48:07Z",
+ "results_up_to": "2026-12-28",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-28T01:06:27Z"
+  "finished_at": "2026-12-29T01:47:59Z"
  },
  "models": [
-  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-12-16",
   "negbin_pit_comp-noodds_2026-12-16-ucl-exp",
   "negbin_pit_comp-noodds_2026-12-16-uel-exp"
@@ -81,7 +80,7 @@
    "name": "UEFA Europa League",
    "country": "Europe",
    "tier": 1,
-   "fixtures": 18,
+   "fixtures": 36,
    "featured": true
   },
   {
@@ -145,7 +144,7 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 3
+   "fixtures": 0
   },
   {
    "id": "scotland-premiership",
@@ -198,7 +197,6 @@
   }
  ],
  "days": [
-  "2026-12-28",
   "2026-12-29",
   "2026-12-30",
   "2027-01-01",
@@ -219,22 +217,23 @@
   "2027-01-23",
   "2027-01-24",
   "2027-01-26",
-  "2027-01-27"
+  "2027-01-27",
+  "2027-01-28"
  ],
  "counts": {
-  "fixtures": 445,
-  "with_odds": 3,
-  "cold_start": 27,
-  "results": 711,
+  "fixtures": 460,
+  "with_odds": 0,
+  "cold_start": 40,
+  "results": 707,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 229,
+  "official": 138,
   "experimental": 72,
-  "oldest": "2026-11-28"
+  "oldest": "2026-11-29"
  },
  "model_history": [
   {
