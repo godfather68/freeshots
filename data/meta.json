@@ -1,12 +1,13 @@
 {
  "schema": 1,
- "built_at": "2026-12-29T01:48:07Z",
+ "built_at": "2026-12-29T13:32:45Z",
  "results_up_to": "2026-12-28",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-29T01:47:59Z"
+  "finished_at": "2026-12-29T13:32:37Z"
  },
  "models": [
+  "cand_odds_surge-odds_2026-11-29",
   "fin_c-noodds_2026-12-16",
   "negbin_pit_comp-noodds_2026-12-16-ucl-exp",
   "negbin_pit_comp-noodds_2026-12-16-uel-exp"
@@ -50,14 +51,14 @@
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 0
+   "fixtures": 12
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 0
+   "fixtures": 12
   },
   {
    "id": "uefa-champions-league",
@@ -144,7 +145,7 @@
    "name": "Primeira Liga",
    "country": "Portugal",
    "tier": 1,
-   "fixtures": 0
+   "fixtures": 3
   },
   {
    "id": "scotland-premiership",
@@ -221,8 +222,8 @@
   "2027-01-28"
  ],
  "counts": {
-  "fixtures": 460,
-  "with_odds": 0,
+  "fixtures": 487,
+  "with_odds": 55,
   "cold_start": 40,
   "results": 707,
   "provisional_results": 0
