@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2026-12-31T22:13:24Z",
+ "built_at": "2027-01-01T00:36:19Z",
  "results_up_to": "2026-12-30",
  "last_job": {
   "status": "ok",
-  "finished_at": "2026-12-31T22:13:16Z"
+  "finished_at": "2027-01-01T00:36:10Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-12-30",
@@ -125,7 +125,7 @@
    "name": "Serie A",
    "country": "Italy",
    "tier": 1,
-   "fixtures": 55
+   "fixtures": 65
   },
   {
    "id": "italy-serie-b",
@@ -153,7 +153,7 @@
    "name": "Premiership",
    "country": "Scotland",
    "tier": 1,
-   "fixtures": 23
+   "fixtures": 24
   },
   {
    "id": "scotland-championship",
@@ -181,21 +181,21 @@
    "name": "La Liga",
    "country": "Spain",
    "tier": 1,
-   "fixtures": 45
+   "fixtures": 55
   },
   {
    "id": "spain-segunda-division",
    "name": "Segunda Division",
    "country": "Spain",
    "tier": 2,
-   "fixtures": 50
+   "fixtures": 61
   },
   {
    "id": "turkey-super-lig",
    "name": "Super Lig",
    "country": "Turkey",
    "tier": 1,
-   "fixtures": 18
+   "fixtures": 27
   }
  ],
  "days": [
@@ -220,10 +220,11 @@
   "2027-01-26",
   "2027-01-27",
   "2027-01-28",
-  "2027-01-30"
+  "2027-01-30",
+  "2027-01-31"
  ],
  "counts": {
-  "fixtures": 573,
+  "fixtures": 614,
   "with_odds": 120,
   "cold_start": 40,
   "results": 702,
