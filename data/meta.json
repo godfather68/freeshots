@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "built_at": "2027-01-01T00:36:19Z",
+ "built_at": "2027-01-02T01:40:31Z",
  "results_up_to": "2026-12-30",
  "last_job": {
   "status": "ok",
-  "finished_at": "2027-01-01T00:36:10Z"
+  "finished_at": "2027-01-02T01:40:20Z"
  },
  "models": [
   "cand_odds_surge-odds_2026-12-30",
@@ -38,28 +38,28 @@
    "name": "Premier League",
    "country": "England",
    "tier": 1,
-   "fixtures": 50
+   "fixtures": 49
   },
   {
    "id": "england-championship",
    "name": "Championship",
    "country": "England",
    "tier": 2,
-   "fixtures": 60
+   "fixtures": 48
   },
   {
    "id": "england-league-one",
    "name": "League One",
    "country": "England",
    "tier": 3,
-   "fixtures": 12
+   "fixtures": 3
   },
   {
    "id": "england-league-two",
    "name": "League Two",
    "country": "England",
    "tier": 4,
-   "fixtures": 12
+   "fixtures": 2
   },
   {
    "id": "uefa-champions-league",
@@ -199,7 +199,6 @@
   }
  ],
  "days": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
@@ -224,19 +223,19 @@
   "2027-01-31"
  ],
  "counts": {
-  "fixtures": 614,
-  "with_odds": 120,
+  "fixtures": 582,
+  "with_odds": 88,
   "cold_start": 40,
-  "results": 702,
+  "results": 686,
   "provisional_results": 0
  },
  "record": {
   "since": "2026-10-13T08:48:36Z"
  },
  "awaiting_results": {
-  "official": 119,
+  "official": 149,
   "experimental": 72,
-  "oldest": "2026-12-02"
+  "oldest": "2026-12-05"
  },
  "model_history": [
   {
